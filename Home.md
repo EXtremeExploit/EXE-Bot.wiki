@@ -51,13 +51,13 @@ Rolls a dice
 Rates something
 
 
-## Fun
+### Fun
 * **say** Says whatever you want
 
 * **lenny** Sends the lenny face
 
 
-## Osu
+### Osu
 * **osuStdUser** 
 Gets info about an user in the Standard mode
 
@@ -71,6 +71,6 @@ Gets info about an user in the CatchTheBeat mode
 Gets info about an user in the Mania mode
 
 
-## Misc
+### Misc
 * **ping**
 Pings the bot and the discord API
