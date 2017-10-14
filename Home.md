@@ -4,73 +4,103 @@ EXE Bot is a Discord bot created in Node.JS
 
 ## Commands
 
-### Support
-* **Invite**
-Invites me to your server
-
-* **Info**
-Info about me
-
-
-### Voice
+## Voice
 * **join**
-Joins to your current voice channel
+ - Description: Joins a channel 
+ - Usage: `e!join`
+
 
 * **play**
-Plays audio into a voice channel from a Youtube video URL
+ - Description: Plays the audio of a youtube video
+ - Usage: `e!play <Youtube Video URL>` 
 
 * **skip**
-Skips the current song
+ - Description: Skips the current song
+ - Usage: `e!skip`
 
-* **stop**
-Leaves the current voice channel
+*  **stop**
+ - Description: Stops playing the current song
+ - Usage: `e!stop`
 
+## Support
+* **invite**
+ - Description: Invite me to your server
+ - Usage: `e!invite`
 
-### Info
+* **info**
+ - Description: Info about me
+ - Usage: `e!info`
+
+## Info
 * **server**
-Info about the server
+ - Description: Info about the server
+ - Usage: `e!server`
 
 * **role**
-Info about a role
+ - Description: Info about a role 
+ - Usage: `e!role <RoleName>`
 
 * **channel**
-Info about a channel
+ - Description: Info about a channel
+ - Usage: `e!channel <#channel>`
 
 * **user**
-Info about you
+ - Description: Info about you
+ - Usage: `e!user <@someone>`
 
 * **avatar**
-Gets your AvatarURL
+ - Description: Gets your AvatarURL
+ - Usage: `e!avatar`
 
-
-### Random
+## Random
 * **roll**
-Rolls a dice
+ - Description: Rolls a dice
+ - Usage: `e!roll`
 
 * **rate**
-Rates something
+ - Description: Rates something
+ - Usage: `e!rate <something>`
+
+* **8ball**
+ - Description: Asks the 8ball a question
+ - Usage: `e!8ball <question>`
+
+## Fun
+* **say**
+ - Description: Says whatever you want
+ - Usage: `e!say <text>`
+
+* **lenny**
+ - Description: Sends the lenny face
+ - Usage: `e!lenny`
+
+* **cookie**
+ - Description: Gives a cookie to someone
+ - Usage: `e!cookie <@someone>`
+
+## Osu
+* **osuStdUser**
+ - Description: Gets info about an user in the Standard mode
+ - Usage: `e!osuStdUser <osu!username>`
 
 
-### Fun
-* **say** Says whatever you want
+* **osuTaikoUser**
+ - Description: Gets info about an user in the Taiko mode 
+ - Usage: `e!osuTaikoUser <osu!username>`
 
-* **lenny** Sends the lenny face
+* **osuCtbUser**
+ - Description: Gets info about an user in the CatchTheBeat mode
+ - Usage: `e!osuCtbUser <osu!username>`
+ 
+* **osuManiaUser**
+ - Description: Gets info about an user in the Mania mode 
+ - Usage: `e!osuManiaUser <osu!username>`
 
+* **osuBeatmap**
+ - Description: Gets info about an osu!beatmap
+ - Usage: `e!osuBeatmap <osu!beatmap ID>`
 
-### Osu
-* **osuStdUser** 
-Gets info about an user in the Standard mode
-
-* **osuTaikoUser** 
-Gets info about an user in the Taiko mode
-
-* **osuCtbUser** 
-Gets info about an user in the CatchTheBeat mode
-
-* **osuManiaUser** 
-Gets info about an user in the Mania mode
-
-
-### Misc
-* **ping**
-Pings the bot and the discord API
+## Misc
+  - **ping**
+  - Description: Pings the bot and the Discord API
+  - Usage: `e!ping`
