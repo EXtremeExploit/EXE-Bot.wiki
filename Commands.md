@@ -1,1 +1,102 @@
-a
+## Commands
+
+## Voice
+* **join**
+ - Description: Joins a channel 
+ - Usage: `e!join`
+
+
+* **play**
+ - Description: Plays the audio of a youtube video
+ - Usage: `e!play <Youtube Video URL>` 
+
+* **skip**
+ - Description: Skips the current song
+ - Usage: `e!skip`
+
+*  **stop**
+ - Description: Stops playing the current song
+ - Usage: `e!stop`
+
+## Support
+* **invite**
+ - Description: Invite me to your server
+ - Usage: `e!invite`
+
+* **info**
+ - Description: Info about me
+ - Usage: `e!info`
+
+## Info
+* **server**
+ - Description: Info about the server
+ - Usage: `e!server`
+
+* **role**
+ - Description: Info about a role 
+ - Usage: `e!role <RoleName>`
+
+* **channel**
+ - Description: Info about a channel
+ - Usage: `e!channel <#channel>`
+
+* **user**
+ - Description: Info about you
+ - Usage: `e!user <@someone>`
+
+* **avatar**
+ - Description: Gets your AvatarURL
+ - Usage: `e!avatar`
+
+## Random
+* **roll**
+ - Description: Rolls a dice
+ - Usage: `e!roll`
+
+* **rate**
+ - Description: Rates something
+ - Usage: `e!rate <something>`
+
+* **8ball**
+ - Description: Asks the 8ball a question
+ - Usage: `e!8ball <question>`
+
+## Fun
+* **say**
+ - Description: Says whatever you want
+ - Usage: `e!say <text>`
+
+* **lenny**
+ - Description: Sends the lenny face
+ - Usage: `e!lenny`
+
+* **cookie**
+ - Description: Gives a cookie to someone
+ - Usage: `e!cookie <@someone>`
+
+## Osu
+* **osuStdUser**
+ - Description: Gets info about an user in the Standard mode
+ - Usage: `e!osuStdUser <osu!username>`
+
+
+* **osuTaikoUser**
+ - Description: Gets info about an user in the Taiko mode 
+ - Usage: `e!osuTaikoUser <osu!username>`
+
+* **osuCtbUser**
+ - Description: Gets info about an user in the CatchTheBeat mode
+ - Usage: `e!osuCtbUser <osu!username>`
+ 
+* **osuManiaUser**
+ - Description: Gets info about an user in the Mania mode 
+ - Usage: `e!osuManiaUser <osu!username>`
+
+* **osuBeatmap**
+ - Description: Gets info about an osu!beatmap
+ - Usage: `e!osuBeatmap <osu!beatmap ID>`
+
+## Misc
+  - **ping**
+  - Description: Pings the bot and the Discord API
+  - Usage: `e!ping`
