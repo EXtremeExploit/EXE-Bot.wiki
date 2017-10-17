@@ -1,0 +1,9 @@
+- **Q: Can i copy the code of the bot?**
+- **A:** Yes, but only if you give credits and from where you copied it
+
+* **Q: How i can contact to you?**
+* **A:** Contact me by Discord, EXtremeExploit#1133
+
+More Questions will be added soon...
+
+
