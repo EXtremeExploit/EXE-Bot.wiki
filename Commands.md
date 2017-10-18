@@ -34,7 +34,7 @@
 
 * **role**
  - Description: Info about a role 
- - Usage: `e!role <RoleName>`
+ - Usage: `e!role <@Role>`
 
 * **channel**
  - Description: Info about a channel
