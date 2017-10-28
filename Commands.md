@@ -96,6 +96,22 @@
  - Description: Gets info about an osu!beatmap
  - Usage: `e!osuBeatmap <osu!beatmap ID>`
 
+* **osuStdBest**
+ - Description: Gets the best play of an user in the Standard mode
+ - Usage: `e!osuStdBest <osu!username>`
+
+* **osuTaikoBest**
+ - Description: Gets the best play of an user in the Taiko mode
+ - Usage: `e!osuTaikoBest <osu!username>`
+
+* **osuCtbBest**
+ - Description: Gets the best play of an user in the CatchTheBeat mode
+ - Usage: `e!osuCtbBest <osu!username>`
+
+* **osuManiaBest**
+ - Description: Gets the best play of an user in the mania mode
+ - Usage: `e!osuManiaBest <osu!username>`
+
 ## Misc
   - **ping**
   - Description: Pings the bot and the Discord API
