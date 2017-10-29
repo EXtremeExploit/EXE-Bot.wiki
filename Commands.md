@@ -61,6 +61,19 @@
  - Description: Asks the 8ball a question
  - Usage: `e!8ball <question>`
 
+## Moderation
+* **kick**
+ - Description: Kicks someone
+ - Usage: `e!kick <@someone>`
+
+* **ban**
+ - Description: Bans someone
+ - Usage: `e!ban <@someone>`
+
+* **purge**
+ - Description: Deletes a count of messages in a channel
+ - Usage: `e!purge <number>`
+
 ## Fun
 * **say**
  - Description: Says whatever you want
