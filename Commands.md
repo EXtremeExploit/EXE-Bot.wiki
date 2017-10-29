@@ -61,6 +61,10 @@
  - Description: Asks the 8ball a question
  - Usage: `e!8ball <question>`
 
+* **cat**
+ - Description: Gets a random cat image
+ - Usage: `e!cat`
+
 ## Moderation
 * **kick**
  - Description: Kicks someone
