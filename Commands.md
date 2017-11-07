@@ -91,6 +91,10 @@
  - Description: Gives a cookie to someone
  - Usage: `e!cookie <@someone>`
 
+* **reverse**
+ - Description: Returns the given text but reversed
+ - Usage: `e!reverse <text>`
+
 ## Osu
 * **osuStdUser**
  - Description: Gets info about an user in the Standard mode
