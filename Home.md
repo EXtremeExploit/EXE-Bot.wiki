@@ -5,6 +5,9 @@ EXE Bot is a Discord bot created just for fun, no moderation, or stuff like that
 # Commands
 * Full [commands list](https://github.com/EXtremeExploit/EXE-Bot/wiki/Commands)
 
+# Replies
+* Full [Replies list](https://github.com/EXtremeExploit/EXE-Bot/wiki/Replies)
+
 # Software
 
 Software used is **JavaScript** in **Node.JS**
