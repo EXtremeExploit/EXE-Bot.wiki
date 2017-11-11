@@ -65,6 +65,10 @@
  - Description: Gets a random cat image
  - Usage: `e!cat`
 
+* **dog**
+  - Description: Gets a random dog image
+  - Usage: `e!cat`
+
 ## Moderation
 * **kick**
  - Description: Kicks someone
