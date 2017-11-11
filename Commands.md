@@ -1,5 +1,10 @@
-## Commands
+## Reference
+ - `<>` = Necessary
+ - `[]` = Optional
+ - `@` = Mention
+ - `#` = Channel mention
 
+## Commands
 ## Voice
 * **join**
  - Description: Joins a channel 
@@ -42,11 +47,11 @@
 
 * **user**
  - Description: Info about you
- - Usage: `e!user <@someone>`
+ - Usage: `e!user [@Member]`
 
 * **avatar**
  - Description: Gets your AvatarURL
- - Usage: `e!avatar`
+ - Usage: `e!avatar [@Member]`
 
 ## Random
 * **roll**
@@ -55,7 +60,7 @@
 
 * **rate**
  - Description: Rates something
- - Usage: `e!rate <something>`
+ - Usage: `e!rate <text>`
 
 * **8ball**
  - Description: Asks the 8ball a question
@@ -72,11 +77,11 @@
 ## Moderation
 * **kick**
  - Description: Kicks someone
- - Usage: `e!kick <@someone>`
+ - Usage: `e!kick <@Member>`
 
 * **ban**
  - Description: Bans someone
- - Usage: `e!ban <@someone>`
+ - Usage: `e!ban <@Member>`
 
 * **purge**
  - Description: Deletes a count of messages in a channel
@@ -93,7 +98,7 @@
 
 * **cookie**
  - Description: Gives a cookie to someone
- - Usage: `e!cookie <@someone>`
+ - Usage: `e!cookie <@Member>`
 
 * **reverse**
  - Description: Returns the given text but reversed
