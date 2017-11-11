@@ -135,5 +135,9 @@
 
 ## Misc
   - **ping**
-  - Description: Pings the bot and the Discord API
-  - Usage: `e!ping`
+   - Description: Pings the bot and the Discord API
+   - Usage: `e!ping`
+
+ - **uptime**
+  - Description: Displays the uptime since the bot had the READY event
+  - Usage: `e!uptime`
