@@ -83,9 +83,9 @@
  - Description: Bans someone
  - Usage: `e!ban <@Member>`
 
-* **purge**
+* **prune**
  - Description: Deletes a count of messages in a channel
- - Usage: `e!purge <number>`
+ - Usage: `e!prune<number>`
 
 ## Fun
 * **say**
