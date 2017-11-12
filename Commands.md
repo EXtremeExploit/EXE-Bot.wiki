@@ -100,6 +100,10 @@
  - Description: Gives a cookie to someone
  - Usage: `e!cookie <@Member>`
 
+* **pat**
+ - Description: Gives a headpat to someone
+ - Usage: `e!pat <@Member>`
+
 * **reverse**
  - Description: Returns the given text but reversed
  - Usage: `e!reverse <text>`
