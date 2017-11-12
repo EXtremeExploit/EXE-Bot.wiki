@@ -7,7 +7,7 @@
 ## Commands
 ## Voice
 * **join**
- - Description: Joins a channel 
+ - Description: Joins a voice channel 
  - Usage: `e!join`
 
 
@@ -46,11 +46,11 @@
  - Usage: `e!channel <#channel>`
 
 * **user**
- - Description: Info about you
+ - Description: Info about you/someone
  - Usage: `e!user [@Member]`
 
 * **avatar**
- - Description: Gets your AvatarURL
+ - Description: Gets your/someone 's Avatar
  - Usage: `e!avatar [@Member]`
 
 ## Random
@@ -85,7 +85,7 @@
 
 * **prune**
  - Description: Deletes a count of messages in a channel
- - Usage: `e!prune<number>`
+ - Usage: `e!prune <number>`
 
 ## Fun
 * **say**
@@ -146,6 +146,10 @@
   - **ping**
    - Description: Pings the bot and the Discord API
    - Usage: `e!ping`
+
+- **pong**
+   - Description: Pongs the bot and the Discord API
+   - Usage: `e!pong`
 
  - **uptime**
   - Description: Displays the uptime since the bot had the READY event
