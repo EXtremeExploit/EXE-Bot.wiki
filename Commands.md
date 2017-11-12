@@ -100,6 +100,10 @@
  - Description: Gives a cookie to someone
  - Usage: `e!cookie <@Member>`
 
+* **sandwich**
+ - Description: Gives a sandwich to someone
+ - Usage: `e!sandwich <@Member>`
+
 * **pat**
  - Description: Gives a headpat to someone
  - Usage: `e!pat <@Member>`
