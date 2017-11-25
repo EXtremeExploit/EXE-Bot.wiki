@@ -4,6 +4,10 @@
 * **Q: How i can contact to you?**
 * **A:** Contact me by Discord, EXtremeExploit#1133
 
-More Questions will be added soon...
+* **Q: How i can use this code for my bot?**
+* **A:** Edit the .json file at **json/settings.json**, then if you want to add some code, add it to **scripts/customCode.js**
+
+
+- More Questions will be added soon...
 
 
