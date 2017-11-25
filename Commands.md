@@ -6,152 +6,152 @@
 
 ## Commands
 ## Voice
-* **join**
- - Description: Joins a voice channel 
- - Usage: `e!join`
+- **join**
+  - Description: Joins a voice channel 
+  - Usage: `e!join`
 
 
-* **play**
- - Description: Plays the audio of a youtube video
- - Usage: `e!play <Youtube Video URL>` 
+- **play**
+   - Description: Plays the audio of a youtube video
+   - Usage: `e!play <Youtube Video URL>` 
 
-* **skip**
- - Description: Skips the current song
- - Usage: `e!skip`
+- **skip**
+  - Description: Skips the current song
+  - Usage: `e!skip`
 
-*  **stop**
- - Description: Stops playing the current song
- - Usage: `e!stop`
+-  **stop**
+  - Description: Stops playing the current song
+  - Usage: `e!stop`
 
 ## Support
-* **invite**
- - Description: Invite me to your server
- - Usage: `e!invite`
+- **invite**
+  - Description: Invite me to your server
+  - Usage: `e!invite`
 
-* **info**
- - Description: Info about me
- - Usage: `e!info`
+- **info**
+  - Description: Info about me
+  - Usage: `e!info`
 
 ## Info
-* **server**
- - Description: Info about the server
- - Usage: `e!server`
+- **server**
+  - Description: Info about the server
+  - Usage: `e!server`
 
-* **role**
- - Description: Info about a role 
- - Usage: `e!role <@Role>`
+- **role**
+  - Description: Info about a role 
+  - Usage: `e!role <@Role>`
 
-* **channel**
- - Description: Info about a channel
- - Usage: `e!channel <#channel>`
+- **channel**
+  - Description: Info about a channel
+  - Usage: `e!channel <#channel>`
 
-* **user**
- - Description: Info about you/someone
- - Usage: `e!user [@Member]`
+- **user**
+  - Description: Info about you/someone
+  - Usage: `e!user [@Member]`
 
-* **avatar**
- - Description: Gets your/someone 's Avatar
- - Usage: `e!avatar [@Member]`
+- **avatar**
+  - Description: Gets your/someone 's Avatar
+  - Usage: `e!avatar [@Member]`
 
 ## Random
-* **roll**
- - Description: Rolls a dice
- - Usage: `e!roll`
+- **roll**
+  - Description: Rolls a dice
+  - Usage: `e!roll`
 
-* **rate**
- - Description: Rates something
- - Usage: `e!rate <text>`
+- **rate**
+  - Description: Rates something
+  - Usage: `e!rate <text>`
 
-* **8ball**
- - Description: Asks the 8ball a question
- - Usage: `e!8ball <question>`
+- **8ball**
+  - Description: Asks the 8ball a question
+  - Usage: `e!8ball <question>`
 
-* **cat**
- - Description: Gets a random cat image
- - Usage: `e!cat`
+- **cat**
+  - Description: Gets a random cat image
+  - Usage: `e!cat`
 
-* **dog**
+- **dog**
   - Description: Gets a random dog image
   - Usage: `e!dog`
 
 ## Moderation
-* **kick**
- - Description: Kicks someone
- - Usage: `e!kick <@Member>`
+- **kick**
+  - Description: Kicks someone
+  - Usage: `e!kick <@Member>`
 
-* **ban**
- - Description: Bans someone
- - Usage: `e!ban <@Member>`
+- **ban**
+  - Description: Bans someone
+  - Usage: `e!ban <@Member>`
 
-* **prune**
- - Description: Deletes a count of messages in a channel
- - Usage: `e!prune <number>`
+- **prune**
+  - Description: Deletes a count of messages in a channel
+  - Usage: `e!prune <number>`
 
 ## Fun
-* **say**
- - Description: Says whatever you want
- - Usage: `e!say <text>`
+- **say**
+  - Description: Says whatever you want
+  - Usage: `e!say <text>`
 
-* **lenny**
- - Description: Sends the lenny face
- - Usage: `e!lenny`
+- **lenny**
+  - Description: Sends the lenny face
+  - Usage: `e!lenny`
 
-* **cookie**
- - Description: Gives a cookie to someone
- - Usage: `e!cookie <@Member>`
+- **cookie**
+  - Description: Gives a cookie to someone
+  - Usage: `e!cookie <@Member>`
 
-* **sandwich**
- - Description: Gives a sandwich to someone
- - Usage: `e!sandwich <@Member>`
+- **sandwich**
+  - Description: Gives a sandwich to someone
+  - Usage: `e!sandwich <@Member>`
 
-* **pat**
- - Description: Gives a headpat to someone
- - Usage: `e!pat <@Member>`
+- **pat**
+  - Description: Gives a headpat to someone
+  - Usage: `e!pat <@Member>`
 
-* **reverse**
- - Description: Returns the given text but reversed
- - Usage: `e!reverse <text>`
+- **reverse**
+  - Description: Returns the given text but reversed
+  - Usage: `e!reverse <text>`
 
 ## Osu
-* **osuStdUser**
- - Description: Gets info about an user in the Standard mode
- - Usage: `e!osuStdUser <osu!username>`
+- **osuStdUser**
+  - Description: Gets info about an user in the Standard mode
+  - Usage: `e!osuStdUser <osu!username>`
 
 
-* **osuTaikoUser**
- - Description: Gets info about an user in the Taiko mode 
- - Usage: `e!osuTaikoUser <osu!username>`
+- **osuTaikoUser**
+  - Description: Gets info about an user in the Taiko mode 
+  - Usage: `e!osuTaikoUser <osu!username>`
 
-* **osuCtbUser**
- - Description: Gets info about an user in the CatchTheBeat mode
- - Usage: `e!osuCtbUser <osu!username>`
+- **osuCtbUser**
+  - Description: Gets info about an user in the CatchTheBeat mode
+  - Usage: `e!osuCtbUser <osu!username>`
  
-* **osuManiaUser**
- - Description: Gets info about an user in the Mania mode 
- - Usage: `e!osuManiaUser <osu!username>`
+- **osuManiaUser**
+  - Description: Gets info about an user in the Mania mode 
+  - Usage: `e!osuManiaUser <osu!username>`
 
-* **osuBeatmap**
- - Description: Gets info about an osu!beatmap
- - Usage: `e!osuBeatmap <osu!beatmap ID>`
+- **osuBeatmap**
+  - Description: Gets info about an osu!beatmap
+  - Usage: `e!osuBeatmap <osu!beatmap ID>`
 
-* **osuStdBest**
- - Description: Gets the best play of an user in the Standard mode
- - Usage: `e!osuStdBest <osu!username>`
+- **osuStdBest**
+  - Description: Gets the best play of an user in the Standard mode
+  - Usage: `e!osuStdBest <osu!username>`
 
-* **osuTaikoBest**
- - Description: Gets the best play of an user in the Taiko mode
- - Usage: `e!osuTaikoBest <osu!username>`
+- **osuTaikoBest**
+  - Description: Gets the best play of an user in the Taiko mode
+  - Usage: `e!osuTaikoBest <osu!username>`
 
-* **osuCtbBest**
- - Description: Gets the best play of an user in the CatchTheBeat mode
- - Usage: `e!osuCtbBest <osu!username>`
+- **osuCtbBest**
+  - Description: Gets the best play of an user in the CatchTheBeat mode
+  - Usage: `e!osuCtbBest <osu!username>`
 
-* **osuManiaBest**
- - Description: Gets the best play of an user in the mania mode
- - Usage: `e!osuManiaBest <osu!username>`
+- **osuManiaBest**
+  - Description: Gets the best play of an user in the mania mode
+  - Usage: `e!osuManiaBest <osu!username>`
 
 ## Misc
-  - **ping**
+- **ping**
    - Description: Pings the bot and the Discord API
    - Usage: `e!ping`
 
@@ -159,6 +159,6 @@
    - Description: Pongs the bot and the Discord API
    - Usage: `e!pong`
 
- - **uptime**
+- **uptime**
   - Description: Displays the uptime since the bot had the READY event
   - Usage: `e!uptime`
