@@ -162,3 +162,7 @@
 - **uptime**
   - Description: Displays the uptime since the bot had the READY event
   - Usage: `e!uptime`
+
+- **wiki**
+  - Description: Sends all the wikis available for the bot
+  - Usage: `e!wiki`
